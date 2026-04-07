@@ -55,11 +55,10 @@ Personal portfolio built from scratch, showcasing projects and skills.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soujanya1513&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soujanya1513&layout=compact&hide_border=true&theme=default" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=soujanya1513&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </p>
 
 ---
